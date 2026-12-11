@@ -1,0 +1,51 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "",
+  "Description": "",
+  "Plugins": [
+    {
+      "Name": "ModelingToolsEditorMode",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "GameplayStateTree",
+      "Enabled": true
+    },
+    {
+      "Enabled": true,
+      "Name": "EnhancedInput"
+    },
+    {
+      "Enabled": true,
+      "Name": "PythonScriptPlugin"
+    },
+    {
+      "Enabled": true,
+      "Name": "EditorScriptingUtilities"
+    },
+    {
+      "Enabled": true,
+      "Name": "GeometryScripting"
+    },
+    {
+      "Enabled": true,
+      "Name": "ProceduralMeshComponent"
+    }
+  ],
+  "Modules": [
+    {
+      "LoadingPhase": "Default",
+      "Name": "JellyBodySystem",
+      "Type": "Runtime"
+    },
+    {
+      "Type": "Editor",
+      "LoadingPhase": "Default",
+      "Name": "JellyBodySystemGraphTools"
+    }
+  ]
+}
